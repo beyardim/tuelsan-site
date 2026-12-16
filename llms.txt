@@ -29,14 +29,14 @@
 ## Sayfalar
 
 - [Ana sayfa](https://tuelsan.com.tr/): İzmit merkezli Tüelsan Enerji Mühendislik: elektrik proje, SEDAŞ proje onayı, AG/OG tesis taahhüdü, YG işletme sorumluluğu, kompanzasyon ve periyodik ölçümler. 2011’den beri Kocaeli, Sakarya, Yalova ve İstanbul’da.
-- [Hizmetlerimiz](https://tuelsan.com.tr/hizmetler.html): Ruhsat, şantiye ve paratoner projeleri, SEDAŞ onayı, AG/OG tesis taahhüdü, YG işletme sorumluluğu, kompanzasyon, topraklama ve periyodik ölçümler.
-- [Kurumsal](https://tuelsan.com.tr/kurumsal.html): 2011’den beri Kocaeli merkezli Tüelsan Enerji Mühendislik: hakkımızda, belgelerimiz (SMM, EKİPNET, YG işletme sorumluluğu) ve çalışma sürecimiz.
-- [Elektrik hesaplamaları 2027](https://tuelsan.com.tr/hesaplamalar.html): Ücretsiz elektrik hesaplamaları: reaktif ceza, kompanzasyon, elektrik faturası, güç artışı, gerilim düşümü, trafo seçimi, kısa devre, aydınlatma ve YG işletme sorumluluğu teklifi.
-- [Sıkça sorulanlar](https://tuelsan.com.tr/sss.html): Elektrik projesi, SEDAŞ onayı, abonelik, YG işletme sorumluluğu ve periyodik ölçümler hakkında sıkça sorulan sorular.
-- [İletişim](https://tuelsan.com.tr/iletisim.html): Tüelsan Enerji Mühendislik iletişim: +90 532 131 05 41, Ömerağa Mh. Şahabettin Bilgisu Cd. Tüysüzler İş Hanı No:89 Kat:6/29 İzmit / Kocaeli.
-- [Kocaeli’de elektrik güç artışı](https://tuelsan.com.tr/kocaeli-guc-artisi.html): Kocaeli’de elektrik güç artışı: proje, SEDAŞ başvurusu ve abonelik işlemleri tek elden.
-- [İzmit’te topraklama ölçümü ve periyodik kontrol](https://tuelsan.com.tr/izmit-topraklama-olcumu.html): İzmit ve Kocaeli’de topraklama, paratoner ve periyodik elektrik ölçümleri; İSG denetimine hazır rapor.
-- [Sakarya’da YG işletme sorumluluğu](https://tuelsan.com.tr/sakarya-yg-isletme.html): Sakarya’da trafo merkezleri için YG işletme sorumluluğu hizmeti; belgeli elektrik mühendisi, düzenli kontrol ve kayıt.
+- [Hizmetlerimiz](https://tuelsan.com.tr/hizmetler): Ruhsat, şantiye ve paratoner projeleri, SEDAŞ onayı, AG/OG tesis taahhüdü, YG işletme sorumluluğu, kompanzasyon, topraklama ve periyodik ölçümler.
+- [Kurumsal](https://tuelsan.com.tr/kurumsal): 2011’den beri Kocaeli merkezli Tüelsan Enerji Mühendislik: hakkımızda, belgelerimiz (SMM, EKİPNET, YG işletme sorumluluğu) ve çalışma sürecimiz.
+- [Elektrik hesaplamaları 2027](https://tuelsan.com.tr/hesaplamalar): Ücretsiz elektrik hesaplamaları: reaktif ceza, kompanzasyon, elektrik faturası, güç artışı, gerilim düşümü, trafo seçimi, kısa devre, aydınlatma ve YG işletme sorumluluğu teklifi.
+- [Sıkça sorulanlar](https://tuelsan.com.tr/sss): Elektrik projesi, SEDAŞ onayı, abonelik, YG işletme sorumluluğu ve periyodik ölçümler hakkında sıkça sorulan sorular.
+- [İletişim](https://tuelsan.com.tr/iletisim): Tüelsan Enerji Mühendislik iletişim: +90 532 131 05 41, Ömerağa Mh. Şahabettin Bilgisu Cd. Tüysüzler İş Hanı No:89 Kat:6/29 İzmit / Kocaeli.
+- [Kocaeli’de elektrik güç artışı](https://tuelsan.com.tr/kocaeli-guc-artisi): Kocaeli’de elektrik güç artışı: proje, SEDAŞ başvurusu ve abonelik işlemleri tek elden.
+- [İzmit’te topraklama ölçümü ve periyodik kontrol](https://tuelsan.com.tr/izmit-topraklama-olcumu): İzmit ve Kocaeli’de topraklama, paratoner ve periyodik elektrik ölçümleri; İSG denetimine hazır rapor.
+- [Sakarya’da YG işletme sorumluluğu](https://tuelsan.com.tr/sakarya-yg-isletme): Sakarya’da trafo merkezleri için YG işletme sorumluluğu hizmeti; belgeli elektrik mühendisi, düzenli kontrol ve kayıt.
 
 ## Sıkça sorulanlar
 
@@ -56,7 +56,7 @@
 
 ## Yasal
 
-- [KVKK aydınlatma metni](https://tuelsan.com.tr/kvkk.html)
-- [Gizlilik ve çerez politikası](https://tuelsan.com.tr/gizlilik.html)
+- [KVKK aydınlatma metni](https://tuelsan.com.tr/kvkk)
+- [Gizlilik ve çerez politikası](https://tuelsan.com.tr/gizlilik)
 
 Son güncelleme: 2026-12-15
